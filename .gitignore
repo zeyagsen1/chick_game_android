@@ -1,0 +1,36 @@
+# This file should be placed in the root of your project
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# MemoryCaptures can get excessive
+/[Mm]emoryCaptures/
+
+# Asset meta files should only be ignored when the corresponding asset is also ignored
+!*.asset.meta
+!*.prefab.meta
+!*.unity.meta
+# (and so on for all extensions...)
+
+# Windows thumbnail cache files
+Thumbs.db
+ehthumbs.db
+
+# Visual Studio / Rider files
+.vs/
+.idea/
+*.sln
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
